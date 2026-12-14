@@ -1,0 +1,64 @@
+{
+  "samples": [
+    {
+      "image": "../screenshots/sample1.png",
+      "hp": [
+        76,
+        21,
+        73,
+        15,
+        12,
+        83,
+        36
+      ]
+    },
+    {
+      "image": "../screenshots/sample2.png",
+      "hp": [
+        62,
+        14,
+        93,
+        60,
+        73,
+        46,
+        77
+      ]
+    },
+    {
+      "image": "../screenshots/sample3.png",
+      "hp": [
+        47,
+        87,
+        52,
+        65,
+        18,
+        37,
+        78
+      ]
+    },
+    {
+      "image": "../screenshots/clean_user.png",
+      "hp": [
+        47,
+        87,
+        52,
+        65,
+        18,
+        37,
+        78
+      ]
+    },
+    {
+      "image": "../screenshots/live_fullscreen.png",
+      "hp": [
+        32,
+        5,
+        50,
+        74,
+        93,
+        60,
+        59
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hearth-height-overlay"
+version = "1.5.0"
+description = "识别炉石传说对手随从生命值，叠加显示高度与 ↓/↑/~~ 变化提示的桌面辅助工具"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "mss>=9.0",
+    "pynput>=1.7",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6.0"]
+
+[project.scripts]
+hearth-height-overlay = "hearth_height_overlay.main:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hearth_height_overlay = ["../../assets/*"]
