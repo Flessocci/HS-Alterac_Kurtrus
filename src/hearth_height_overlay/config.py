@@ -110,10 +110,10 @@ class AppConfig:
     label_gap: int = 42
     # 在以上基准位置之上的额外偏移（1080p 像素，按分辨率等比缩放；正值=右/下，负值=左/上）
     # 用于微调标注整体位置：横向偏移按屏幕宽度缩放，纵向偏移按屏幕高度缩放
-    overlay_offset_x: int = 0
-    overlay_offset_y: int = 0
+    overlay_offset_x: int = 22
+    overlay_offset_y: int = -110
     # 两行文字之间的行距（1080p 像素，按分辨率缩放；0 = 按字号自动，约 1.35 倍字号）
-    label_line_spacing: int = 0
+    label_line_spacing: int = 50
 
     # ---- 识别值核对（显示在随从血量数字正上方，用于发现 52 误识别成 62 这类错误） ----
     # 是否显示识别出的生命值；建议在排查识别错误时开启，确认无误后可关闭
